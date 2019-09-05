@@ -1,3 +1,3 @@
 # Criterio de hecho 
-*** Testing curzado 
+1. Testing curzado 
 
